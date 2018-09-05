@@ -1,6 +1,6 @@
-###List of Community Group Associations
+# List of Community Group Associations
 
-##ETH Magicians
+## ETH Magicians
 Discourse Page:https://ethereum-magicians.org/
 
 GitHub Repository:https://github.com/ethereum-magicians
@@ -9,7 +9,7 @@ Council of Prague Notes:
 * Sept 5 https://hackmd.io/s/SyfCOLpDm
 
 
-##ETH Berlin
+## ETH Berlin
 
 Website: https://ethberlin.com/
 
